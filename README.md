@@ -50,7 +50,7 @@ I began my journey in Software Development, but I soon realised that what excite
 ![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)
 ![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white)
 ![Windows Terminal](https://img.shields.io/badge/Windows_Terminal-4D4D4D?style=for-the-badge&logo=windowsterminal&logoColor=white)
-![Jira](https://shields.iobadge/Jira?style=for-the-badge&logo=azuredevops&logoColor=white)
+![Jira](https://shields.io/badge/Jira?style=for-the-badge&logo=azuredevops&logoColor=white)
 <!--
 **Nazneen8/Nazneen8** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
